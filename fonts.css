@@ -1,0 +1,9 @@
+@font-face{
+    font-family:'welcome' ;
+    src: url(GipazGraffitiDemo-3azrZ.otf);
+}
+h1{
+    text-align: center;
+font-family: 'welcome'
+;
+}
